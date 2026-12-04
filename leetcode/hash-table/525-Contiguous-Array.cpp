@@ -5,7 +5,7 @@ public:
     
        int ans = 0;
        int sum = 0;
-      map<int,int> seenatindex;
+      unordered_map<int,int> seenatindex;
        for(int i = 0;i< n;i++){
        if(nums[i] == 0)sum--;
        else sum++;
