@@ -8,7 +8,7 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 171**
+**Total solved: 172**
 
 ## Codeforces
 
@@ -56,14 +56,14 @@ Solutions organized by primary topic folder.
 
 Solutions from the CSES Problem Set, organized by section.
 
-**Solved: 17**
+**Solved: 18**
 
 | Section | Solved |
 | --- | --- |
 | [graph-algorithms](./cses/graph-algorithms) | 8 |
 | [range-queries](./cses/range-queries) | 1 |
 | [sliding-window-problems](./cses/sliding-window-problems) | 2 |
-| [sorting-and-searching](./cses/sorting-and-searching) | 3 |
+| [sorting-and-searching](./cses/sorting-and-searching) | 4 |
 | [tree-algorithms](./cses/tree-algorithms) | 3 |
 
 
@@ -90,5 +90,5 @@ Solutions organized by difficulty level.
 | — | 0 |
 
 
-_Last updated: 2026-12-05_
+_Last updated: 2026-12-06_
 <!-- /cf-sync -->
