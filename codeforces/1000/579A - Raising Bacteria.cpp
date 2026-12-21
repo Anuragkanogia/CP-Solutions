@@ -54,13 +54,7 @@ void solve() {
 
     int cnt = 1;
 
-    while (countsetbits(n) > 1) {
-        int nearesttwopower = getMSSB(n);
-        n -= nearesttwopower;
-        cnt++;
-    }
-
-    cout << cnt << endl;
+ cout<<countsetbits(n)<<endl;
 }
 int32_t main()
 {
