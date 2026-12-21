@@ -8,13 +8,13 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 193**
+**Total solved: 194**
 
 ## Codeforces
 
 Solutions by [anuragsah522](https://codeforces.com/profile/anuragsah522), organized by difficulty rating.
 
-**Solved: 117**
+**Solved: 118**
 
 | Difficulty | Solved |
 | --- | --- |
@@ -22,7 +22,7 @@ Solutions by [anuragsah522](https://codeforces.com/profile/anuragsah522), organi
 | [900](./codeforces/900) | 2 |
 | [1000](./codeforces/1000) | 21 |
 | [1100](./codeforces/1100) | 9 |
-| [1200](./codeforces/1200) | 12 |
+| [1200](./codeforces/1200) | 13 |
 | [1300](./codeforces/1300) | 5 |
 | [1400](./codeforces/1400) | 14 |
 | [1500](./codeforces/1500) | 8 |
